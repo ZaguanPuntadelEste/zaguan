@@ -11,7 +11,7 @@
             "Hasta 24 cuotas",
             "Entrega oct. 2028"
         ],
-        "image": "/assets/images/betania-iv/proyecto-1.jpg",
+        "image": "/assets/images/betania-iv/obra-1.jpg",
         "alt": "Betania IV · Maldonado"
     },
     {

@@ -31,9 +31,9 @@
   <meta property="og:title" content="Proyecto en construcción en Santa Mónica · Lote 348 m² frente a la Laguna | USD 160.000">
   <meta property="og:description" content="Proyecto de dos plantas en construcción sobre terreno propio de 348 m² en Santa Mónica, a 7 km de José Ignacio. 201 m² en hormigón armado frente a la Laguna.">
   <meta property="og:url" content="https://zaguanpropiedades.com/propiedades/santa-monica-casa-hormigon/">
-  <meta property="og:image" content="https://zaguanpropiedades.com/assets/images/propiedades/santa-monica-casa-hormigon/foto_01.jpg">
+  <meta property="og:image" content="https://zaguanpropiedades.com/assets/images/propiedades/santa-monica-casa-hormigon/portada_limpia_16x10.jpg">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:image" content="https://zaguanpropiedades.com/assets/images/propiedades/santa-monica-casa-hormigon/foto_01.jpg">
+  <meta name="twitter:image" content="https://zaguanpropiedades.com/assets/images/propiedades/santa-monica-casa-hormigon/portada_limpia_16x10.jpg">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -51,7 +51,7 @@
       --border: rgba(243, 240, 232, 0.12);
       --green: #B7D6E0;
       --green-bg: rgba(183, 214, 224, 0.14);
-      --gold: #D4AF37;
+      --sand: #D4CCBD;
     }
     * { box-sizing: border-box; margin: 0; padding: 0; }
     body {
@@ -310,7 +310,7 @@
       gap: 12px;
       margin: 28px 0;
     }
-    .feat-card {
+    .feat-card, .feat-item {
       background: var(--surface);
       border: 1px solid var(--border);
       padding: 16px;
@@ -321,25 +321,25 @@
     .feat-val { font-size: 16px; font-weight: 700; color: var(--bone); font-family: 'Archivo', sans-serif; margin-top: 2px; }
 
     /* Description Section */
-    .content-box {
+    .content-box, .section-card {
       background: var(--surface);
       border: 1px solid var(--border);
       border-radius: 16px;
       padding: 28px;
       margin-bottom: 24px;
     }
-    .content-box h2 { font-size: 20px; color: var(--bone); margin-bottom: 16px; }
-    .content-box p { font-size: 15px; color: #d6e0ea; line-height: 1.7; margin-bottom: 14px; }
-    .content-box ul { list-style: none; margin: 16px 0; }
-    .content-box li {
+    .content-box h2, .section-card h2 { font-size: 20px; color: var(--bone); margin-bottom: 16px; }
+    .content-box p, .section-card p { font-size: 15px; color: #d6e0ea; line-height: 1.7; margin-bottom: 14px; }
+    .content-box ul, .section-card ul, .check-list { list-style: none; margin: 16px 0; }
+    .content-box li, .section-card li, .check-list li {
       padding: 8px 0 8px 24px;
       position: relative;
       font-size: 15px;
       color: #d6e0ea;
       border-bottom: 1px solid rgba(255,255,255,0.06);
     }
-    .content-box li:last-child { border-bottom: none; }
-    .content-box li::before {
+    .content-box li:last-child, .section-card li:last-child, .check-list li:last-child { border-bottom: none; }
+    .content-box li::before, .section-card li::before, .check-list li::before {
       content: "✓";
       position: absolute;
       left: 0;
@@ -348,7 +348,7 @@
     }
 
     /* Sidebar Conversion Card */
-    .sticky-card {
+    .sticky-card, .price-box {
       position: sticky;
       top: 90px;
       background: var(--surface);
@@ -357,16 +357,24 @@
       padding: 28px;
       box-shadow: 0 20px 40px rgba(0,0,0,0.4);
     }
-    .price-tag {
+    .price-box .price-tag {
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: var(--green);
+      font-family: 'Archivo', sans-serif;
+      margin-bottom: 6px;
+      display: block;
+    }
+    .price-amount {
       font-size: 34px;
       font-weight: 800;
       color: var(--bone);
       font-family: 'Archivo', sans-serif;
       margin-bottom: 4px;
-      display: flex;
-      align-items: baseline;
-      gap: 6px;
     }
+    .price-note { font-size: 13px; color: var(--muted); font-weight: 500; margin-bottom: 20px; }
     .price-period { font-size: 15px; font-weight: 500; color: var(--muted); }
     .price-subtitle { font-size: 13px; color: var(--green); font-weight: 600; margin-bottom: 20px; }
 
@@ -374,7 +382,7 @@
     .check-item { display: flex; align-items: flex-start; gap: 10px; font-size: 14px; margin-bottom: 10px; color: #d6e0ea; }
     .check-icon { color: var(--green); font-weight: 800; }
 
-    .btn-wa-main {
+    .btn-wa-main, .btn-wa {
       display: flex;
       align-items: center;
       justify-content: center;
@@ -390,7 +398,23 @@
       cursor: pointer;
       text-align: center;
     }
-    .btn-wa-main:hover { background: #B7D6E0; transform: translateY(-2px); }
+    .btn-wa-main:hover, .btn-wa:hover { background: #B7D6E0; transform: translateY(-2px); }
+    .sidebar-facts {
+      margin-top: 20px;
+      border-top: 1px solid var(--border);
+      padding-top: 14px;
+      display: grid;
+      gap: 10px;
+    }
+    .sidebar-facts > div {
+      display: flex;
+      justify-content: space-between;
+      gap: 12px;
+      font-size: 13.5px;
+      color: #d6e0ea;
+    }
+    .sidebar-facts > div span { color: var(--muted); }
+    .sidebar-facts > div strong { color: var(--bone); text-align: right; }
     .sidebar-help { font-size: 12px; text-align: center; color: var(--muted); margin-top: 12px; }
 
     /* Map Box */
@@ -632,7 +656,7 @@
     <div class="property-layout">
       <section>
         <div class="badges-row">
-          <span class="badge badge-outline" style="border-color:rgba(212,175,55,0.45); color:#D4AF37;">REF. ZAG-VTA-01</span>
+          <span class="badge badge-outline" style="border-color:#D4CCBD; color:#F3F0E8;">REF. ZAG-VTA-01</span>
           <span class="badge badge-primary">Venta directa</span>
           <span class="badge badge-green">Hormigón armado</span>
           <span class="badge badge-outline">Santa Mónica · A 7 km de José Ignacio</span>
@@ -641,16 +665,16 @@
 
         <h1 class="prop-title">Proyecto en construcción en Santa Mónica: estructura sólida de hormigón armado frente a la Laguna</h1>
 
-        <div class="mobile-conversion-lead" style="background: rgba(18, 59, 74, 0.4); border: 1px solid #C9A66B; border-radius: 8px; padding: 14px 16px; margin: 16px 0 20px 0;">
+        <div class="mobile-conversion-lead" style="background: rgba(18, 59, 74, 0.4); border: 1px solid #D4CCBD; border-radius: 8px; padding: 14px 16px; margin: 16px 0 20px 0;">
           <div style="display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: 8px;">
             <div>
-              <span style="font-size: 24px; font-weight: 700; color: #FFF;">USD 160.000</span>
-              <span style="font-size: 13px; color: #C9A66B; font-weight: 600;">· Lote propio 348 m²</span>
+              <span style="font-size: 24px; font-weight: 700; color: #F3F0E8;">USD 160.000</span>
+              <span style="font-size: 13px; color: #B7D6E0; font-weight: 600;">· Lote propio 348 m²</span>
             </div>
             <span style="background: #0F2738; color: #F3EFE6; border: 1px solid #B7D6E0; font-size: 11px; font-weight: 700; padding: 3px 8px; border-radius: 4px;">201 m² edificados en 2 plantas</span>
           </div>
-          <div style="margin-top: 10px; font-size: 12.5px; color: #E0E6ED; border-top: 1px dashed rgba(201, 166, 107, 0.3); padding-top: 8px;">
-            <strong style="color: #FFF;">Documentación:</strong> Caracterización urbana vigente y croquis base disponibles. Consultá el número de padrón y planos por WhatsApp.
+          <div style="margin-top: 10px; font-size: 12.5px; color: #E0E6ED; border-top: 1px dashed rgba(212, 204, 189, 0.35); padding-top: 8px;">
+            <strong style="color: #F3F0E8;">Documentación:</strong> Caracterización urbana vigente y croquis base disponibles. Consultá el número de padrón y planos por WhatsApp.
           </div>
         </div>
 
@@ -659,26 +683,25 @@
         </p>
 
         <div class="gallery-lead" onclick="openLightbox(0)">
-          <img id="main-img" src="/assets/images/propiedades/santa-monica-casa-hormigon/foto_01.jpg" alt="Proyecto en construcción en Santa Mónica frente a la Laguna y el océano">
-          <span class="gallery-lead-hint">🔍 Tocar para ampliar (8 fotos y croquis)</span>
+          <img id="main-img" src="/assets/images/propiedades/santa-monica-casa-hormigon/portada_limpia_16x10.jpg" alt="Proyecto en construcción en Santa Mónica frente a la Laguna y el océano">
+          <span class="gallery-lead-hint">🔍 Tocar para ampliar (7 fotos y croquis)</span>
         </div>
 
         <div class="gallery-thumbs">
-          <div class="thumb active" onclick="openLightbox(0)"><img src="/assets/images/propiedades/santa-monica-casa-hormigon/foto_01.jpg" alt="Vista a la Laguna y el océano"></div>
+          <div class="thumb active" onclick="openLightbox(0)"><img src="/assets/images/propiedades/santa-monica-casa-hormigon/portada_limpia_16x10.jpg" alt="Vista exterior de la obra en Santa Mónica"></div>
           <div class="thumb" onclick="openLightbox(1)"><img src="/assets/images/propiedades/santa-monica-casa-hormigon/foto_02.jpg" alt="Estructura de 2 plantas en hormigón armado"></div>
-          <div class="thumb" onclick="openLightbox(2)"><img src="/assets/images/propiedades/santa-monica-casa-hormigon/foto_07.jpg" alt="Google Street View frente a la Laguna en Santa Mónica"></div>
-          <div class="thumb" onclick="openLightbox(3)"><img src="/assets/images/propiedades/santa-monica-casa-hormigon/foto_03.jpg" alt="Planta alta luminosa"></div>
-          <div class="thumb" onclick="openLightbox(4)"><img src="/assets/images/propiedades/santa-monica-casa-hormigon/foto_04.jpg" alt="Base estructural en planta baja"></div>
-          <div class="thumb" onclick="openLightbox(5)"><img src="/assets/images/propiedades/santa-monica-casa-hormigon/foto_05.jpg" alt="Salida a terraza panorámica"></div>
-          <div class="thumb" onclick="openLightbox(6)"><img src="/assets/images/propiedades/santa-monica-casa-hormigon/foto_06.jpg" alt="Entorno natural en Santa Mónica"></div>
-          <div class="thumb" onclick="openLightbox(7)"><img src="/assets/images/propiedades/santa-monica-casa-hormigon/collage_croquis.jpg" alt="Croquis base en 2 plantas"></div>
+          <div class="thumb" onclick="openLightbox(2)"><img src="/assets/images/propiedades/santa-monica-casa-hormigon/foto_03.jpg" alt="Planta alta luminosa"></div>
+          <div class="thumb" onclick="openLightbox(3)"><img src="/assets/images/propiedades/santa-monica-casa-hormigon/foto_04.jpg" alt="Base estructural en planta baja"></div>
+          <div class="thumb" onclick="openLightbox(4)"><img src="/assets/images/propiedades/santa-monica-casa-hormigon/foto_05.jpg" alt="Salida a terraza panorámica"></div>
+          <div class="thumb" onclick="openLightbox(5)"><img src="/assets/images/propiedades/santa-monica-casa-hormigon/foto_06.jpg" alt="Entorno natural en Santa Mónica"></div>
+          <div class="thumb" onclick="openLightbox(6)"><img src="/assets/images/propiedades/santa-monica-casa-hormigon/collage_croquis.jpg" alt="Croquis base en 2 plantas"></div>
         </div>
 
         <div class="section-card" style="margin-top:24px;">
           <h2>🎥 Adelanto del recorrido en obra (14 s)</h2>
           <p style="font-size:14px; color:var(--muted); margin-bottom:16px;">Mirá el adelanto de la estructura de hormigón armado y la vista abierta a la Laguna desde planta alta. Si te interesa, pedinos el video completo sin cortes por WhatsApp.</p>
           <div style="display:flex; justify-content:center; background:#050D15; border-radius:12px; overflow:hidden; border:1px solid var(--border);">
-            <video controls playsinline preload="metadata" poster="/assets/images/propiedades/santa-monica-casa-hormigon/foto_01.jpg" style="max-height:540px; width:auto; max-width:100%;">
+            <video controls playsinline preload="metadata" poster="/assets/images/propiedades/santa-monica-casa-hormigon/portada_limpia_16x10.jpg" style="max-height:540px; width:auto; max-width:100%;">
               <source src="/assets/images/propiedades/santa-monica-casa-hormigon/recorrido.mp4" type="video/mp4">
             </video>
           </div>
@@ -769,7 +792,7 @@
   </div>
 
   <div id="lightbox" class="lightbox" role="dialog" aria-modal="true" aria-label="Visor interactivo de fotos">
-    <div class="lightbox-counter" id="lightbox-counter">1 / 8</div>
+    <div class="lightbox-counter" id="lightbox-counter">1 / 7</div>
     <button class="lightbox-close" onclick="closeLightbox()" aria-label="Cerrar visor">&times;</button>
     <button class="lightbox-nav lightbox-prev" onclick="prevLightbox(event)" aria-label="Foto anterior">&#10094;</button>
     <div class="lightbox-content" id="lightbox-touch-area" onclick="event.stopPropagation()">
@@ -781,9 +804,8 @@
 
   <script>
     var gallery = [
-      { src: '/assets/images/propiedades/santa-monica-casa-hormigon/foto_01.jpg', title: 'Vista panorámica a la Laguna y al océano desde planta alta' },
+      { src: '/assets/images/propiedades/santa-monica-casa-hormigon/portada_limpia_16x10.jpg', title: 'Estructura de 2 plantas sobre lote propio en Santa Mónica frente a la Laguna' },
       { src: '/assets/images/propiedades/santa-monica-casa-hormigon/foto_02.jpg', title: 'Estructura de 2 plantas en hormigón armado y ladrillo visto (201 m²)' },
-      { src: '/assets/images/propiedades/santa-monica-casa-hormigon/foto_07.jpg', title: 'Google Street View · Calle María Belén frente a la Laguna en Santa Mónica' },
       { src: '/assets/images/propiedades/santa-monica-casa-hormigon/foto_03.jpg', title: 'Planta alta luminosa · Aberturas de aluminio ya colocadas' },
       { src: '/assets/images/propiedades/santa-monica-casa-hormigon/foto_04.jpg', title: 'Base estructural en planta baja (100 m² cubiertos)' },
       { src: '/assets/images/propiedades/santa-monica-casa-hormigon/foto_05.jpg', title: 'Salida a terraza panorámica · Caracterización urbana vigente' },
@@ -914,6 +936,17 @@
         }
       };
     })();
+    document.addEventListener('click', function(e) {
+      var a = e.target && e.target.closest ? e.target.closest('a[href*="wa.me"]') : null;
+      if (!a) return;
+      window.dataLayer = window.dataLayer || [];
+      window.dataLayer.push({
+        event: 'whatsapp_click',
+        property_id: 'ZAG-VTA-01',
+        source_page: 'santa_monica',
+        link_text: (a.textContent || '').trim()
+      });
+    });
   </script>
   <script src="/assets/js/novedades-header.js" defer></script>
   <script src="/assets/js/pedidos-abiertos-widget.js" defer></script>
