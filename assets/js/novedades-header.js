@@ -14,7 +14,8 @@
   const origin=path.includes('avances-obra')?'la nota de avances de obra de Betania IV':path.includes('apartamentos-en-pozo')?'la nota del proyecto Betania IV y su financiación hasta en 24 cuotas':'la portada de Novedades del Este';
   document.querySelectorAll('a').forEach(a=>{
     const href=a.getAttribute('href')||'';
-    if(href==='/#contacto'||href==='#contacto'||href==='/whatsapp/'||a.dataset.cta==='betania-contacto'){
+    const isBetaniaPage=path.includes('betania');
+    if(a.dataset.cta==='betania-contacto'||(isBetaniaPage&&(href==='/#contacto'||href==='#contacto'||href==='/whatsapp/'))){
       const msg='Hola, leí '+origin+' en ZAGUÁN. Quiero conocer las unidades y condiciones de compra de Betania IV.';
       a.href='https://wa.me/59898712064?text='+encodeURIComponent(msg);
       a.textContent='Contactanos por WhatsApp'; a.target='_blank'; a.rel='noopener noreferrer';
