@@ -6,6 +6,8 @@ Allow: /
 Disallow: /admin/
 Disallow: /prospecting/
 Disallow: /test/
+Disallow: /publicar/
+Disallow: /publicar-mi-propiedad/
 Disallow: /whatsapp/
 Disallow: /generadorqr/
 Disallow: /tarjetaAW/
@@ -53,6 +55,8 @@ Allow: /
 Disallow: /admin/
 Disallow: /prospecting/
 Disallow: /test/
+Disallow: /publicar/
+Disallow: /publicar-mi-propiedad/
 Disallow: /whatsapp/
 Disallow: /generadorqr/
 Disallow: /tarjetaAW/
@@ -64,6 +68,8 @@ Allow: /
 Disallow: /admin/
 Disallow: /prospecting/
 Disallow: /test/
+Disallow: /publicar/
+Disallow: /publicar-mi-propiedad/
 Disallow: /whatsapp/
 Disallow: /generadorqr/
 Disallow: /tarjetaAW/

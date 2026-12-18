@@ -10,7 +10,6 @@
 - Verificador gratuito de garantías de alquiler anual en Uruguay (Porto Seguro, Sura, Mapfre, Santander, ANDA y Depósito): https://zaguanpropiedades.com/garantias-alquiler/
 - Blog editorial ("Novedades del Este"): https://zaguanpropiedades.com/novedades-del-este/
 - Búsqueda personalizada: https://zaguanpropiedades.com/busqueda-personalizada/
-- Publicar propiedad: https://zaguanpropiedades.com/publicar/
 - WhatsApp directo: https://wa.me/59898712064 (+598 98 712 064)
 - Atención comercial: Mar — ZAGUÁN
 - Territorio: Punta del Este · Maldonado, Uruguay
@@ -113,7 +112,7 @@
 - REF. ZAG-ALQ-07 · Centro de Maldonado Piso 4 Norte (ALQUILADO · Cierre 25/11 · ex $U 27.000 + GC · consultar similares): https://zaguanpropiedades.com/alquileres/maldonado-centro-piso-4-norte/
 - REF. ZAG-ALQ-06 · El Tesoro, La Barra (ALQUILADO · ex $U 28.000/mes · consultar similares): https://zaguanpropiedades.com/alquileres/el-tesoro-juana-de-america/
 
-## Catálogo Unificado de Venta Directa y Pozo (/propiedades/)
+## Catálogo Informativo de Propiedades y Pozo (/propiedades/)
 - Catálogo unificado de ventas (casas, terrenos, Off-Market y pozo): https://zaguanpropiedades.com/propiedades/
 - REF. ZAG-VTA-01 · Santa Mónica, a 7 km de José Ignacio (Proyecto en construcción en hormigón armado sobre lote propio de 348 m², 201 m² edificados frente a la Laguna y el océano, USD 160.000): https://zaguanpropiedades.com/propiedades/santa-monica-casa-hormigon/
 

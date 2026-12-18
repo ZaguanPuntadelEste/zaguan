@@ -33,7 +33,7 @@
       {
         titulo_corto: 'Santa Mónica frente a la Laguna (USD 160.000)',
         href: '/propiedades/santa-monica-casa-hormigon/',
-        badge: 'Venta directa · Obra avanzada',
+        badge: 'Propiedad en venta · Obra avanzada',
         precio: 'USD 160.000',
         detalle: 'Lote propio de 348 m² con 201 m² en hormigón armado a 7 km de José Ignacio y 250 m del mar.',
         fecha_ingreso: '2026-11-22'
